@@ -1,0 +1,16 @@
+{
+  "name": "vercel-topic-image-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public topic image generator for Vercel.",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node --check api/generate.js && node --check api/history.js && node --check api/_lib/generator.js && node --check api/_lib/blob-store.js && node --check api/_lib/topics.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.5.0"
+  },
+  "devDependencies": {
+    "vercel": "^34.3.0"
+  }
+}
